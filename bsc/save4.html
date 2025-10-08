@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>View Timetable</title>
+  <style>
+    table, th, td {
+      border: 1px solid black;
+      padding: 8px;
+      border-collapse: collapse;
+    }
+    button {
+      margin: 2px;
+    }
+  </style>
+</head>
+<body>
+  <h2>Timetable</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Day</th>
+        <th>Period 1</th>
+        <th>Period 2</th>
+        <th>Period 3</th>
+        <th>Period 4</th>
+        <th>Period 5</th>
+      </tr>
+    </thead>
+    <tbody id="timetableBody"></tbody>
+  </table>
+
+  <br>
+  <a href="year1.html">Back to year</a>
+
+  <script>
+    let timetable = JSON.parse(localStorage.getItem("timetable3")) || [];
+
+    const tbody = document.getElementById("timetableBody");
+
+    function renderTable() {
+      tbody.innerHTML = "";
+      if (timetable.length === 0) {
+        tbody.innerHTML = `<tr><td colspan="7">No timetable entries found.</td></tr>`;
+        return;
+      }
+
+      timetable.forEach((row, index) => {
+        const tr = document.createElement("tr");
+        tr.innerHTML = `
+          <td>${row.day}</td>
+          <td>${row.p1}</td>
+          <td>${row.p2}</td>
+          <td>${row.p3}</td>
+          <td>${row.p4}</td>
+          <td>${row.p5}</td>
+        `;
+        tbody.appendChild(tr);
+      });
+    }
+
+    function deleteRow(index) {
+      if (confirm("Are you sure to delete this row?")) {
+        timetable.splice(index, 1);
+        localStorage.setItem("timetable3", JSON.stringify(timetable));
+        renderTable();
+      }
+    }
+
+    function editRow(index) {
+      const row = timetable[index];
+      const day = prompt("Day:", row.day);
+      const p1 = prompt("Period 1:", row.p1);
+      const p2 = prompt("Period 2:", row.p2);
+      const p3 = prompt("Period 3:", row.p3);
+      const p4 = prompt("Period 4:", row.p4);
+      const p5 = prompt("Period 5:", row.p5);
+
+      timetable[index] = { day, p1, p2, p3, p4, p5 };
+      localStorage.setItem("timetable3", JSON.stringify(timetable));
+      renderTable();
+    }
+
+    renderTable();
+  </script>
+</body>
+</html>

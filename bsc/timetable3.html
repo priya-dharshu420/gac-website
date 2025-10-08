@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>View Timetable</title>
+  <style>
+    table, th, td {
+      border: 1px solid black;
+      padding: 8px;
+      border-collapse: collapse;
+    }
+    a {
+      display: inline-block;
+      margin-top: 10px;
+      text-decoration: none;
+      color: white;
+      background-color: #3498db;
+      padding: 8px 16px;
+      border-radius: 4px;
+    }
+    a:hover {
+      background-color: #2980b9;
+    }
+  </style>
+</head>
+<body>
+  <h2>Timetable</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Day</th>
+        <th>Period 1</th>
+        <th>Period 2</th>
+        <th>Period 3</th>
+        <th>Period 4</th>
+        <th>Period 5</th>
+      </tr>
+    </thead>
+    <tbody id="timetableBody"></tbody>
+  </table>
+
+  <br>
+  <a href="first.html">Back </a>
+
+  <script>
+    
+    const savedAt = localStorage.getItem("timetableSavedAt");
+    const now = Date.now();
+    const oneYear = 60 * 60 * 1000 * 24 * 30 * 6;
+
+    if (savedAt && now - parseInt(savedAt) > oneYear) {
+      localStorage.removeItem("timetable");
+      localStorage.removeItem("timetableSavedAt");
+      alert("Timetable deleted automatically (older than 1 year).");
+    }
+
+    const timetable = JSON.parse(localStorage.getItem("timetable")) || [];
+
+    const tbody = document.getElementById("timetableBody");
+
+    function renderTable() {
+      tbody.innerHTML = "";
+      if (timetable.length === 0) {
+        tbody.innerHTML = `<tr><td colspan="6">No timetable entries found.</td></tr>`;
+        return;
+      }
+
+      timetable.forEach((row) => {
+        const tr = document.createElement("tr");
+        tr.innerHTML = `
+          <td>${row.day}</td>
+          <td>${row.p1}</td>
+          <td>${row.p2}</td>
+          <td>${row.p3}</td>
+          <td>${row.p4}</td>
+          <td>${row.p5}</td>
+        `;
+        tbody.appendChild(tr);
+      });
+    }
+
+    renderTable();
+  </script>
+</body>
+</html>

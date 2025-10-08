@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>BSC CS NOTES</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background:WHITE;
+      padding: 0px;
+      margin: 0px;
+    }
+
+    .button {
+      display: flex;
+      align-items: center;
+      margin: 30px 0;
+      width: 220px;
+      border-radius: 10px;
+      font-weight: bold;
+      color: white;
+      text-decoration: none;
+      padding: 12px 20px;
+      transition: 0.3s;
+    }
+
+    .icon-box {
+      width: 50px;
+      height: 50px;
+      clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-right: 10px;
+      font-size: 20px;
+      background-color: white;
+      color: inherit;
+      
+    }
+
+    .register { background-color: #26c281;
+    margin-top:50px }
+    .register .icon-box { color: #26c281; }
+
+    .signin { background-color: #d91e18; }
+    .signin .icon-box { color: #d91e18; }
+
+    .signout { background-color: #f5ab35; }
+    .signout .icon-box { color: #f5ab35; }
+
+    .cart { background-color: #4b4b4b; }
+    .cart .icon-box { color: #4b4b4b; }
+.cs{
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+    padding:3px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+
+}
+.cs-links{
+    display:flex;
+    column-gap: 20px;
+
+}
+.cs-link a{
+    text-decoration: none;
+    color:black;
+
+}
+.cs-link a:hover{
+text-decoration: underline;
+color:rgb(64, 55, 55);
+}
+  </style>
+</head>
+<body>
+    <!--cs student-->
+    <nav class="cs">
+     <h1>CS STUDENTS </h1>
+     <div class="cs-links">
+        <p class="cs-link"><a href="index.html">HOME</a></p>
+        <p class="cs-link"><a href="login.html">LOGIN</a></p>
+     </div>
+
+    </nav>
+    <center>
+
+  <a href="subject.html" class="button register">
+    <div class="icon-box">📘</div>
+    subject
+  </a>
+
+  <a href="syllabus.html" class="button signin">
+    <div class="icon-box">📄</div>
+    syllabus
+  </a>
+
+  <a href="year1.html" class="button signout">
+    <div class="icon-box">🗓️ </div>
+    time table
+  </a>
+
+  <a href="notes.html" class="button cart">
+    <div class="icon-box">📝</div>
+    notes
+  </a>
+</center>
+</body>
+</html>
+
+  
+ 

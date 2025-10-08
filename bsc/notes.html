@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Semester - Subjects</title>
+  <style>
+    .cs{
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+    padding:3px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+
+}
+.cs-links{
+    display:flex;
+    column-gap: 20px;
+
+}
+.cs-link a{
+    text-decoration: none;
+    color:black;
+
+}
+.cs-link a:hover{
+text-decoration: underline;
+color:rgb(64, 55, 55);
+}
+    body {
+      font-family: "Segoe UI", sans-serif;
+      background: #f0f4ff;
+      margin: 0;
+      padding: 0px;
+      display: flex;
+      flex-direction: column;
+    }
+    h2 {
+      color: #222;
+    }
+    .list-item {
+      background: #ffffff;
+      margin: 5px 0;
+      padding: 10px 12px;
+      border-radius: 6px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+      cursor: pointer;
+      font-size: 14px;
+      width: 200px;
+      text-align: center;
+      color: #1a73e8;
+      font-weight: 500;
+      transition: 0.3s;
+      
+    }
+    .list-item:hover {
+      background: #1a73e8;
+      color: #fff;
+      transform: translateY(-2px);
+    }
+    .nested {
+      margin-top: 5px;
+      display: none;
+      text-align: center;
+    }
+    .nested div {
+      background: #eef3ff;
+      padding: 5px 8px;
+      margin: 3px 0;
+      border-radius: 5px;
+      font-size: 13px;
+      color: #333;
+      text-align: center;
+      box-shadow: inset 0 1px 2px rgba(0,0,0,0.08);
+      cursor: pointer;
+    }
+    .nested div:hover {
+      background: #cfe0ff;
+      color: #000;
+    }
+    .main{
+        margin-top: 100px;
+        margin-left: 40%;
+    }
+    a{
+      text-decoration: none;
+      color: #000;
+    }
+  </style>
+</head>
+<body>
+    <nav class="cs">
+     <h1>CS STUDENTS </h1>
+     <div class="cs-links">
+        <p class="cs-link"><a href="index.html">HOME</a></p>
+        <p class="cs-link"><a href="login.html">LOGIN</a></p>
+     </div>
+    </nav>
+
+<div class="main">
+  <div class="list-item" onclick="toggle(this)" >Semester 1</div>
+  <div class="nested">
+ 
+    <div class="list-item" onclick="toggle(this)"><a href="https://www.vssut.ac.in/lecture_notes/lecture1424354156.pdf">Programming in C</a></div>
+
+    <div class="list-item" onclick="toggle(this)"><a href="DMunits.html">Discrete Mathematics</a></div>
+
+    <div class="list-item" onclick="toggle(this)"><a href="FOIunits.html">Funtamental of Information Technology</a></div>
+
+    <div class="list-item" onclick="toggle(this)"><a href="pstunit.html">Problem Solving Techniques</a></div>
+
+  </div>
+
+  <!-- 🔹 Semester 2 (8 Subjects) -->
+  <div class="list-item" onclick="toggle(this)">Semester 2</div>
+  <div class="nested">
+    <!-- Subject 1 to 8 -->
+    <div class="list-item" onclick="toggle(this)"><a href="DSAunits.html">Data Structures and Algorithms</a></div>
+
+    <div class="list-item" onclick="toggle(this)"><a href="NMunits.html">Numarical Methods</a></div>
+  
+    <div class="list-item" onclick="toggle(this)"><a href="OFunits.html">Office Automation</a></div>
+
+    <div class="list-item" onclick="toggle(this)">Advanced Excel</div>
+    <div class="nested"><div>Unit 1</div><div>Unit 2</div><div>Unit 3</div><div>Unit 4</div><div>Unit 5</div></div>
+  </div>
+
+  <!-- 🔹 Semester 3 (9 Subjects) -->
+  <div class="list-item" onclick="toggle(this)">Semester 3</div>
+  <div class="nested">
+    <!-- Subject 1 to 9 -->
+    <div class="list-item" onclick="toggle(this)"><a href="https://www.scribd.com/document/796873503/python-unit-1-to-5">Python Programming</a></div>
+
+    <div class="list-item" onclick="toggle(this)">Python Programming Lab</div>
+    <div class="nested"><div>Unit 1</div><div>Unit 2</div><div>Unit 3</div><div>Unit 4</div><div>Unit 5</div></div>
+
+    <div class="list-item" onclick="toggle(this)"><a href="https://sist.sathyabama.ac.in/sist_coursematerial/uploads/SMTA1207.pdf">Statical Methods and its Application</a></div>
+
+    <div class="list-item" onclick="toggle(this)">PHP Programming</div>
+    <div class="nested"><div>Unit 1</div><div>Unit 2</div><div>Unit 3</div><div>Unit 4</div><div>Unit 5</div></div>
+
+    <div class="list-item" onclick="toggle(this)">Environment Studies</div>
+    <div class="nested"><div>Unit 1</div><div>Unit 2</div><div>Unit 3</div><div>Unit 4</div><div>Unit 5</div></div>
+  </div>
+
+  <!-- 🔹 Semester 4 (8 Subjects) -->
+  <div class="list-item" onclick="toggle(this)">Semester 4</div>
+  <div class="nested">
+    <!-- Subject 1 to 8 -->
+    <div class="list-item" onclick="toggle(this)"><a href="https://www.msuniv.ac.in/images/distance%20education/learning%20materials/ug%20pg/ug//bca/III%20Year%20-%20DJA3E%20-%20Java%20Programming.pdf">Java Programming</a></div>
+
+    <div class="list-item" onclick="toggle(this)"><a href="https://mrcet.com/downloads/digital_notes/IT/DIGITAL%20LOGIC%20DESIGN%20(R17A0461).pdf">Digital Logic Fundamentals</a></div>
+
+    <div class="list-item" onclick="toggle(this)"><a href="https://aitskadapa.ac.in/img/pdf/cse-SOFTWARE-TESTING-min.pdf">Software Testing</a></div>
+
+    <div class="list-item" onclick="toggle(this)"><a href="evs.pdf">Environment Studies</a></div>
+  </div>
+
+  <!-- 🔹 Semester 5 (5 Subjects) -->
+  <div class="list-item" onclick="toggle(this)">Semester 5</div>
+  <div class="nested">
+    <!-- Subject 1 to 5 -->
+    <div class="list-item" onclick="toggle(this)"><a href="software.pdf">Software Engineering</a></div>
+
+    <div class="list-item" onclick="toggle(this)"><a href="DBMSunits.html">Database Management System </a></div>
+
+    
+    <div class="list-item" onclick="toggle(this)"><a href="OSunits.html"></a>Operating System</div>
+    
+
+    <div class="list-item" onclick="toggle(this)"><a href="https://mrcet.com/downloads/digital_notes/CSE/IV%20Year/(R17A0528%20)%20Big%20Data%20Analytics%20Digital%20notes.pdf">Big Data Analytics</a></div>
+    
+    
+    <div class="list-item" onclick="toggle(this)"><a href="VEunits.html">Value Education</a></div>
+  </div>
+
+  <!-- 🔹 Semester 6 (8 Subjects) -->
+  <div class="list-item" onclick="toggle(this)">Semester 6</div>
+  <div class="nested">
+    <!-- Subject 1 to 8 -->
+    <div class="list-item" onclick="toggle(this)"><a href="https://www.vssut.ac.in/lecture_notes/lecture1428550521.pdf">Computer Networks</a></div>
+
+    <div class="list-item" onclick="toggle(this)"><a href="https://mu.ac.in/wp-content/uploads/2022/07/Advanced-Web-Programming.pdf">.NET Programming</a></div>
+
+    <div class="list-item" onclick="toggle(this)"><a href="https://sde.uoc.ac.in/sites/default/files/sde_videos/Digital%20Image%20Processing%203rd%20ed.%20-%20R.%20Gonzalez,%20R.%20Woods-ilovepdf-compressed.pdf">Image Processing</a></div>
+    
+    <div class="list-item" onclick="toggle(this)"><a href="AIunits.html">Artificial Intelligence</a></div>
+    
+  </div>
+</div>
+
+  <script>
+    function toggle(el) {
+      let next = el.nextElementSibling;
+      if (next && next.classList.contains("nested")) {
+        next.style.display = (next.style.display === "block") ? "none" : "block";
+      }
+    }
+  </script>
+</body>
+</html>

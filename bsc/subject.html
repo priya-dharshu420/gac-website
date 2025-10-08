@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Semester Buttons</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin:0;
+
+    }
+       .cs{
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+    padding:3px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+
+}
+.cs-links{
+    display:flex;
+    column-gap: 20px;
+
+}
+.cs-link a{
+    text-decoration: none;
+    color:black;
+
+}
+.cs-link a:hover{
+text-decoration: underline;
+color:rgb(64, 55, 55);
+}
+
+    .sem-btn {
+      display: block;         
+      margin: 10px auto;     
+      padding: 10px 15px;      
+      font-size: 14px;        
+      width: 200px;           
+      border-radius: 8px;     
+      background-color: rgb(42, 80, 184);
+      color:white;
+      border: none;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .sem-btn:hover {
+      background-color:rgb(4, 4, 124) ;
+    }
+    a{
+        text-decoration: none;
+        color: white;
+    }
+    .sem{
+            margin-top: 150px;
+    }
+    .back{
+      color:black;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+      <nav class="cs">
+     <h1>CS STUDENTS </h1>
+     <div class="cs-links">
+        <p class="cs-link"><a href="index.html">HOME</a></p>
+        <p class="cs-link"><a href="login.html">LOGIN</a></p>
+     </div>
+    </nav>
+  <div class="sem">
+  <button class="sem-btn"><a href="sem1.pdf">Semester 1</a></button>
+  <button class="sem-btn"><a href="sem 2.pdf">Semester 2</a></button>
+  <button class="sem-btn"><a href="sem 3.pdf">Semester 3</a></button>
+  <button class="sem-btn"><a href="sem 4.pdf">Semester 4</a></button>
+  <button class="sem-btn"><a href="sem 5.pdf">Semester 5</a></button>
+  <button class="sem-btn"><a href="sem 6.pdf">Semester 6</a></button>
+  <a class="back" href="first.html">back</a>
+
+  </div>
+  
+
+</body>
+</html>

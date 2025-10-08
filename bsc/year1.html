@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Semester - Subjects</title>
+  <style>
+    .cs{
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+    padding:3px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+
+}
+.cs-links{
+    display:flex;
+    column-gap: 20px;
+
+}
+.cs-link a{
+    text-decoration: none;
+    color:black;
+
+}
+.cs-link a:hover{
+text-decoration: underline;
+color:rgb(64, 55, 55);
+}
+  body {
+      font-family: "Segoe UI", sans-serif;
+      background: linear-gradient(135deg, #ede7f6, #f3e5f5);
+      margin: 0;
+      padding: 0px;
+      display: flex;
+      flex-direction: column;
+  }
+  h2 {
+      color: #4a148c;
+      margin-bottom: 20px;
+  }
+  .list-item {
+      background: #ffffff;
+      margin: 6px 0;
+      padding: 12px 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      cursor: pointer;
+      font-size: 15px;
+      width: 240px;
+      text-align: center;
+      color: #6a1b9a;
+      font-weight: 600;
+      transition: all 0.3s ease;
+  }
+  .list-item:hover {
+      background: #6a1b9a;
+      color: #fff;
+      transform: scale(1.05);
+  }
+  .nested {
+      margin-top: 8px;
+      display: none;
+      margin-right: 550px;
+  }
+  .nested div {
+      background: #f3e5f5;
+      padding: 10px 15px;
+      margin: 4px 0;
+      border-radius: 8px;
+      font-size: 14px;
+      color: #4a148c;
+      text-align: center;
+      box-shadow: inset 0 1px 3px rgba(0,0,0,0.1);
+      cursor: pointer;
+      transition: 0.3s;
+  }
+  .nested div:hover {
+      background: #ba68c8;
+      color: #fff;
+      transform: translateX(5px);
+  }
+  .main{
+     margin-top: 200px;
+     margin-left: 40%;
+    }
+
+  </style>
+</head>
+<body>
+     <!--cs student-->
+    <nav class="cs">
+     <h1>CS STUDENTS </h1>
+     <div class="cs-links">
+        <p class="cs-link"><a href="index.html">HOME</a></p>
+        <p class="cs-link"><a href="login.html">LOGIN</a></p>
+     </div>
+
+    </nav>
+<div class="main">
+  <!--  YEAR 1 -->
+  <div class="list-item" onclick="showHide(this)">Year 1</div>
+  <div class="nested">
+    <div><a href="save1.html">Shift 1</a></div>
+    <div><a href="save2.html">Shift 2</a></div>
+  </div>
+
+  <!--  YEAR 2 -->
+  <div class="list-item" onclick="showHide(this)">Year 2</div>
+  <div class="nested">
+    <div><a href="save3.html">Shift 1</a></div>
+    <div><a href="save4">Shift 2</a></div>
+  </div>
+
+  <!--  YEAR 3 -->
+  <div class="list-item" onclick="showHide(this)">Year 3</div>
+  <div class="nested">
+    <div><a href="save5.html">Shift 1</a></div>
+    <div><a href="save6.html">Shift 2</a></div>
+  </div>
+</div>
+
+  <script>
+    function showHide(el) {
+      let next = el.nextElementSibling;
+      if (next && next.classList.contains("nested")) {
+        next.style.display = (next.style.display === "block") ? "none" : "block";
+      }
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Government Arts College, Melur</title>
+  <style>
+    body {
+     font-family: Arial, sans-serif; 
+      margin: 0; padding: 0;
+     }
+    header { 
+      background: maroon; 
+      color: white; 
+      padding: 15px; 
+      display: flex;
+
+ 
+    }
+
+    h1{
+      padding-left:50px;
+      
+    }
+    .logo{
+      width: 100px;
+      height: 100px;
+      padding-left: 300px;
+      border-radius: 5px;
+    }
+
+
+    nav { 
+      background: #444; 
+      padding: 10px; text-align: center; }
+    nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+    section { padding: 40px 20px; }
+    .hero { background: #f7f7f7; text-align: center; padding: 50px 20px; }
+    .hero img { width: 80%; max-width: 500px; border-radius: 10px; }
+    h2 { 
+      color: maroon;
+      
+    
+    }
+    .contact { background: #f1f1f1; padding: 30px; }
+    footer { background: maroon; color: white; text-align: center; padding: 15px; }
+    button{
+   
+      background-color: gray;  /* Green */
+      color: white;
+      padding: 15px 20px;
+
+      font-size: 16px;
+      border:none;
+      border-radius: 20px;
+      cursor: pointer;
+      
+}
+div{
+  text-align: center;
+}
+
+        select {
+      width: 100%;
+      padding: 12px 15px;
+      font-size: 16px;
+      border: 2px solid #ccc;
+      border-radius: 8px;
+      background-color: #f9f9f9;
+      transition: border-color 0.3s ease;
+    }
+    select:focus {
+      border-color: #2575fc;
+      outline: none;
+    }
+.depart{
+  height: 40%;
+  width: 30%;
+  align-items: center;
+  padding-left: 35%;
+}
+#departmentSelect{
+  padding-left: 30%;
+
+}
+  </style>
+</head>
+<body>
+
+  <header>
+    <img class="logo" src="download.jpeg" alt="">
+    <h1>Government Arts College, Melur</h1>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section class="hero">
+    <h2>Greetings!</h2>
+    <p>Welcome to Government Arts College, Melur</p>
+    <img src="gac1.avif" alt="College Building">
+  </section>
+  <div class="depart" >
+      <select id="departmentSelect" onchange="redirectToPage()">
+      <option value="">-- Choose Department --</option>
+      <option value="first.html">Computer Science</option>
+    </select>
+
+  </div>
+
+
+
+ 
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>
+      Government Arts College (GAC) Melur, established in 1969 by the Government of Tamil Nadu, is a leading institution for rural and underprivileged students in Southern Tamil Nadu, offering UG, PG, and Ph.D. programs across various fields like economics and science. Affiliated with Madurai Kamaraj University, the college focuses on academic excellence, empowerment, and holistic development through a supportive learning environment, well-equipped infrastructure, and activities like the National Service Scheme (NSS). 
+
+    </p>
+  </section>
+
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <img src="1.jpeg" alt="Students receiving award" width="400">
+    <img src="2.jpeg" alt="awards" width="400">
+    <img src="3.jpeg" alt="awards" width="400">
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p><b>Address:</b> Trichy Main Road, Melur - 625106, Madurai District, Tamil Nadu</p>
+    <p><b>Email:</b> gacmelur@yahoo.co.in</p>
+    <p><b>Mobile:</b> 9344576046 | <b>Landline:</b> 0452-2902303</p>
+    <p><b>Timings:</b> Mon-Fri: 09:00 AM - 02:00 PM | Sat-Sun: Closed</p>
+  </section> 
+<!-- hitwebcounter Code START -->
+<div class="counter" text-align="center">
+ <a href="https://www.hitwebcounter.com/" target="_blank">
+<img src="https://hitwebcounter.com/counter/counter.php?page=21446217&style=0009&nbdigits=4&type=page&initCount=0" title="Conversion Tools" Alt="Conversion Tools"   border="0" /></a>            
+
+</div>
+ 
+
+
+  <footer>
+    <p>&copy; 2025 Government Arts College, Melur. All Rights Reserved.</p>
+  </footer>
+
+</body>
+  <script>
+    function redirectToPage() {
+      const select = document.getElementById("departmentSelect");
+      const selectedValue = select.value;
+
+      if (selectedValue === "first.html") {
+        window.location.href = selectedValue;
+      }
+    }
+  </script>
+</html>

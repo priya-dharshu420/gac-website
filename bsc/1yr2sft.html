@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>1year 2shift</title>
+</head>
+<body>
+    <center>
+  <h2>Insert Timetable</h2>
+
+  <form id="timetableForm1">
+    <label>Day:
+      <input type="text" name="day" required>
+    </label><br><br>
+
+    <label>Period 1:
+      <input type="text" name="p1" required>
+    </label><br>
+
+    <label>Period 2:
+      <input type="text" name="p2" required>
+    </label><br>
+
+    <label>Period 3:
+      <input type="text" name="p3" required>
+    </label><br>
+
+    <label>Period 4:
+      <input type="text" name="p4" required>
+    </label><br>
+
+    <label>Period 5:
+      <input type="text" name="p5" required>
+    </label><br><br>
+
+    <button type="submit">Save</button>
+  </form>
+
+  <br>
+  <a href="view2.html">View Timetable</a>
+
+  <script>
+    document.getElementById("timetableForm1").onsubmit = function(e) {
+      e.preventDefault();
+
+      const form = new FormData(this);
+      const entry = {
+        day: form.get("day"),
+        p1: form.get("p1"),
+        p2: form.get("p2"),
+        p3: form.get("p3"),
+        p4: form.get("p4"),
+        p5: form.get("p5"),
+      };
+
+      const timetable = JSON.parse(localStorage.getItem("timetable1")) || [];
+      timetable.push(entry);
+      localStorage.setItem("timetable1", JSON.stringify(timetable));
+      this.reset();
+    };
+    localStorage.setItem("timetableSavedAt", Date.now());
+    localStorage.setItem("timetable1", JSON.stringify(timetable));
+localStorage.setItem("timetableSaved", Date.now());
+
+  </script>
+  </center>
+</body>
+</html>
